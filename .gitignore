@@ -1,0 +1,16 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (keep local only)
+PetImages/
+cats_and_dogs_filtered/
+cats_and_dogs_filtered_no_bg/
+cats_and_dogs_full/
+cats_and_dogs_full_no_bg/
+
+# Local experiment archive
+_archive/
